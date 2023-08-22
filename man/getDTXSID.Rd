@@ -22,7 +22,7 @@ Only the first result is returned currently. \bold{The function should be
 regarded as experimental and has not thoroughly been tested.}
 }
 \examples{
-getPcId("MKXZASYAUGDDCJ-NJAFHUGGSA-N")
+getDTXSID("MKXZASYAUGDDCJ-NJAFHUGGSA-N")
 
 }
 \references{
